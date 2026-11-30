@@ -1,0 +1,45 @@
+prefer-no-csd
+cursor {
+  xcursor-theme "default"
+  xcursor-size 24
+  hide-after-inactive-ms 10000
+}
+
+layout {
+  gaps 8
+  center-focused-column "never"
+  always-center-single-column
+  default-column-display "tabbed"
+
+  preset-column-widths {
+    proportion 0.5
+    proportion 0.75
+    proportion 1.0
+  }
+  default-column-width { proportion 0.5; }
+
+  focus-ring {
+    on
+    width 4
+    active-gradient from="#7700AE" to="#0060FF" angle=45 in="oklch longer hue"
+  }
+  tab-indicator {
+    on
+    hide-when-single-tab
+    place-within-column
+    position "right"
+    gap -8.0
+    width 4.0
+    length total-proportion=0.1
+    gaps-between-tabs 10.0
+    corner-radius 10.0
+    active-color "#BA4B5D"
+  }
+  border {
+    off
+  }
+  shadow {
+    off
+  }
+
+}

@@ -1,0 +1,145 @@
+binds {
+    // Launcher
+    Super+Space { spawn "fuzzel"; }
+    Super+V { spawn "noctalia" "msg" "panel-toggle" "session"; }
+
+    // Kitty apps
+    Super+T { spawn "kitty" "--single-instance"; }
+    Super+J { spawn "kitty" "--single-instance" "-e" "nvim" "-c" "Neorg journal today"; }
+    Super+E { spawn "kitty" "--single-instance" "-e" "nvim" "-c" "Neorg workspace life"; }
+    Super+M { spawn "kitty" "--single-instance" "-e" "rmpc"; }
+    Super+H { spawn "kitty" "--single-instance" "-e" "btop"; }
+    Super+G { spawn "kitty" "--single-instance" "-e" "qalc"; }
+
+    // GUI apps
+    Super+F { spawn "thunar"; }
+    Super+L { spawn "helium"; }
+
+    // MPD
+    Shift+Alt+P allow-when-locked=true { spawn "mpc" "toggle"; }
+    Shift+Alt+N allow-when-locked=true { spawn "mpc" "next"; }
+    Shift+Alt+B allow-when-locked=true { spawn "mpc" "prev"; }
+    Shift+Alt+W allow-when-locked=true { spawn "mpc" "volume" "-5"; }
+    Shift+Alt+L allow-when-locked=true { spawn "mpc" "volume" "+5"; }
+    Shift+Alt+D { spawn "musnow.sh"; }
+    // Volume
+    XF86AudioRaiseVolume allow-when-locked=true { spawn "pamixer" "-i" "2"; }
+    XF86AudioLowerVolume allow-when-locked=true { spawn "pamixer" "-d" "2"; }
+    XF86AudioMute        allow-when-locked=true repeat=false { spawn "pamixer" "-t"; }
+    XF86AudioMicMute     allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SOURCE@" "toggle"; }
+
+    // Brightness
+    XF86MonBrightnessUp   allow-when-locked=true { spawn "brightnessctl" "set" "10%+"; }
+    XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "set" "10%-"; }
+
+    // Knob: brightness
+    Super+XF86AudioRaiseVolume allow-when-locked=true { spawn "brightnessctl" "set" "2%+"; }
+    Super+XF86AudioLowerVolume allow-when-locked=true { spawn "brightnessctl" "set" "2%-"; }
+
+    // Knob: mpd
+    Shift+Alt+XF86AudioRaiseVolume allow-when-locked=true { spawn "mpc" "next"; }
+    Shift+Alt+XF86AudioLowerVolume allow-when-locked=true { spawn "mpc" "prev"; }
+    Shift+Alt+XF86AudioMute        allow-when-locked=true { spawn "mpc" "shuffle"; }
+
+    // Screenshots
+    Print       { screenshot; }
+    Shift+Print { screenshot-screen; }
+    Alt+Print   { screenshot-window; }
+    // Focus
+    Super+Left  { focus-column-left-or-last; }
+    Super+Down  { focus-window-down-or-top; }
+    Super+Up    { focus-window-up-or-bottom; }
+    Super+Right { focus-column-right-or-first; }
+    Super+C     { focus-column-left-or-last; }
+    Super+R     { focus-column-right-or-first; }
+    Super+Tab   { switch-focus-between-floating-and-tiling; }
+
+    // Move
+    Super+Shift+Left  { move-column-left; }
+    Super+Shift+Down  { move-window-down; }
+    Super+Shift+Up    { move-window-up; }
+    Super+Shift+Right { move-column-right; }
+    Super+Shift+C     { move-column-left; }
+    Super+Shift+R     { move-column-right; }
+
+    // Monitors
+    Super+Ctrl+Left  { focus-monitor-left; }
+    Super+Ctrl+Down  { focus-monitor-down; }
+    Super+Ctrl+Up    { focus-monitor-up; }
+    Super+Ctrl+Right { focus-monitor-right; }
+    Super+Shift+Ctrl+Left  { move-column-to-monitor-left; }
+    Super+Shift+Ctrl+Down  { move-column-to-monitor-down; }
+    Super+Shift+Ctrl+Up    { move-column-to-monitor-up; }
+    Super+Shift+Ctrl+Right { move-column-to-monitor-right; }
+    Super+Shift+N { move-column-to-monitor-down; }
+    Super+Shift+E { move-column-to-monitor-up; }
+    Super+Shift+I { move-column-to-monitor-right; }
+    Super+Ctrl+Page_Down { move-workspace-to-monitor-next; }
+    Super+Ctrl+Page_Up   { move-workspace-to-monitor-previous; }
+
+    // Workspaces
+    Super+Page_Up   { focus-workspace-up; }
+    Super+Page_Down { focus-workspace-down; }
+    Super+Shift+Page_Up   { move-column-to-workspace-up; }
+    Super+Shift+Page_Down { move-column-to-workspace-down; }
+    Super+1 { focus-workspace 1; }
+    Super+2 { focus-workspace 2; }
+    Super+3 { focus-workspace 3; }
+    Super+Shift+1 { move-column-to-workspace 1; }
+    Super+Shift+2 { move-column-to-workspace 2; }
+    Super+Shift+3 { move-column-to-workspace 3; }
+
+    // Columns / tabs
+    Super+Comma  { consume-or-expel-window-left; }
+    Super+Period { consume-or-expel-window-right; }
+    Super+BracketLeft  { consume-or-expel-window-left; }
+    Super+BracketRight { consume-or-expel-window-right; }
+    Ctrl+Alt+C { toggle-column-tabbed-display; }
+    Super+Alt+Right { focus-window-down; }
+    Super+Alt+Left  { focus-window-up; }
+
+    // Window state
+    Super+Shift+F { toggle-window-floating; }
+    Super+P { switch-preset-column-width; }
+    Super+Shift+P { maximize-window-to-edges; }
+    Super+Shift+T { fullscreen-window; }
+    Super+Ctrl+T { maximize-column; }
+    Super+Ctrl+D { center-column; }
+    Super+Ctrl+Shift+T { toggle-windowed-fullscreen; }
+    Super+W { close-window; }
+
+    // Resize
+    Alt+Ctrl+Left  { set-column-width "-10%"; }
+    Alt+Ctrl+Right { set-column-width "+10%"; }
+    Alt+Ctrl+Up    { set-window-height "-10%"; }
+    Alt+Ctrl+Down  { set-window-height "+10%"; }
+
+    // Knob: column width
+    Alt+Ctrl+XF86AudioRaiseVolume { set-column-width "+1%"; }
+    Alt+Ctrl+XF86AudioLowerVolume { set-column-width "-1%"; }
+    Alt+Ctrl+XF86AudioMute        { switch-preset-column-width; }
+
+    // Mouse scroll
+    Super+WheelScrollDown cooldown-ms=150 { focus-workspace-down; }
+    Super+WheelScrollUp   cooldown-ms=150 { focus-workspace-up; }
+    Super+Ctrl+WheelScrollDown cooldown-ms=150 { move-column-to-workspace-down; }
+    Super+Ctrl+WheelScrollUp   cooldown-ms=150 { move-column-to-workspace-up; }
+    Super+WheelScrollRight { focus-column-right; }
+    Super+WheelScrollLeft  { focus-column-left; }
+    Super+Ctrl+WheelScrollRight { move-column-right; }
+    Super+Ctrl+WheelScrollLeft  { move-column-left; }
+    Super+Shift+WheelScrollDown { focus-column-right; }
+    Super+Shift+WheelScrollUp   { focus-column-left; }
+    Super+Ctrl+Shift+WheelScrollDown { move-column-right; }
+    Super+Ctrl+Shift+WheelScrollUp   { move-column-left; }
+
+    // Touchpad scroll
+    Super+Shift+TouchpadScrollUp   { move-column-to-workspace-up; }
+    Super+Shift+TouchpadScrollDown { move-column-to-workspace-down; }
+    Super+TouchpadScrollUp   { focus-workspace-up; }
+    Super+TouchpadScrollDown { focus-workspace-down; }
+    Super+TouchpadScrollRight { focus-column-right; }
+    Super+TouchpadScrollLeft  { focus-column-left; }
+    Super+Shift+TouchpadScrollRight { move-column-right; }
+    Super+Shift+TouchpadScrollLeft  { move-column-left; }
+}

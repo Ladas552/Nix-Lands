@@ -1,0 +1,66 @@
+window-rule {
+  match is-floating=true
+  shadow {
+    on
+  }
+}
+window-rule {
+  match app-id="mpv" is-floating=true
+  shadow {
+    off
+  }
+}
+
+window-rule {
+  match title="Picture-in-Picture" app-id="firefox"
+  match title="Picture-in-Picture" app-id="helium"
+  match title="Picture-in-Picture" app-id="librewolf"
+  default-floating-position x=50 y=50 relative-to="bottom-right"
+  default-column-width { fixed 420; }
+  default-window-height { fixed 236; }
+  open-floating true
+  open-focused false
+}
+
+// Full screen/size apps
+window-rule {
+  match app-id=".qemu-system-x86_64-wrapped"
+  match app-id="steam_app_0"
+  match app-id="darksoulsii.exe" title="DARK SOULS II"
+  match app-id="steam-"
+  match app-id="steam_proton"
+  match title="osu!" app-id="osu!"
+
+  variable-refresh-rate false
+  open-fullscreen true
+  default-column-width { proportion 1.0; }
+}
+
+window-rule {
+  match app-id="helium"
+  match app-id="firefox"
+  match app-id="librewolf"
+  match app-id="thunderbird"
+  match app-id="element-desktop"
+  match app-id="vesktop"
+
+  open-maximized-to-edges true
+  default-column-width { proportion 1.0; }
+}
+
+// Screencast
+window-rule {
+  match app-id=r#"^org\.keepassxc\.KeePassXC$"#
+  match app-id=r#"^org\.gnome\.World\.Secrets$"#
+  block-out-from "screencast"
+}
+
+window-rule {
+  match is-window-cast-target=true
+
+  border {
+    on
+    active-color "#BA4B5D"
+    inactive-color "#BA4B5D"
+  }
+}

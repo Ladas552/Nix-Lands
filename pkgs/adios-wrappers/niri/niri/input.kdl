@@ -1,0 +1,21 @@
+input {
+  keyboard {
+    xkb {
+      layout "canary,kz"
+      options "grp:caps_toggle"
+    }
+  }
+
+  touchpad {
+    tap
+    natural-scroll
+    scroll-factor 1.0
+    middle-emulation
+  }
+
+  mouse {
+    accel-profile "flat"
+  }
+
+  workspace-auto-back-and-forth
+}

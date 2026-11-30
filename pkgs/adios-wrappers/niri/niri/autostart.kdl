@@ -1,0 +1,4 @@
+spawn-at-startup "brightnessctl" "set" "37%"
+spawn-at-startup "thunar" "-d"
+spawn-at-startup "kitty" "--start-as=hidden" "--single-instance"
+spawn-at-startup "noctalia"
