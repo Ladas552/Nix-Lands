@@ -1,9 +1,4 @@
 { types, ... }:
 {
-  options = {
-    tack = {
-      type = types.attrs;
-      defaultFunc = { options }: options.tack;
-    };
-  };
+  options.tack.type = types.attrs;
 }

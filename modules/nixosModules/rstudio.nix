@@ -11,6 +11,7 @@
         (pkgs.rstudioWrapper.override {
           packages = [
             pkgs.rPackages.tidyverse
+            pkgs.rPackages.MASS
           ];
         })
       ];

@@ -9,7 +9,7 @@
   ];
   config = { self, pkgs, ... }: {
     environment = {
-      systemPackages = [ self.packages.${pkgs.stdenv.hostPlatform.system}.kitty.drv ];
+      systemPackages = [ self.packages.${pkgs.stdenv.hostPlatform.system}.kitty.result ];
       shellAliases = {
         kssh = "kitten ssh"; # for kitty terminal
       };

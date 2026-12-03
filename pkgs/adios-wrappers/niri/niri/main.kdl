@@ -6,6 +6,11 @@ hotkey-overlay {
 xwayland-satellite {
   off
 }
+
+recent-windows {
+  off
+}
+
 screenshot-path "~/Pictures/screenshots/%Y-%m-%d_%H:%M:%S.png";
 layout {
   // You may also want to hide the tab indicator

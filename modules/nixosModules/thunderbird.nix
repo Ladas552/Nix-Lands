@@ -5,7 +5,7 @@
   ];
   config = { self, pkgs, ... }: {
     environment.systemPackages = [
-      self.packages.${pkgs.stdenv.hostPlatform.system}.thunderbird.drv
+      self.packages.${pkgs.stdenv.hostPlatform.system}.thunderbird.result
     ];
 
     # persist for Impermanence

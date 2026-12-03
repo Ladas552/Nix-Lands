@@ -13,11 +13,11 @@
     {
       programs.niri = {
         enable = true;
-        package = self.packages.${pkgs.stdenv.hostPlatform.system}.niri.drv;
+        package = self.packages.${pkgs.stdenv.hostPlatform.system}.niri.result;
         useNautilus = false;
       };
       environment.systemPackages = with pkgs; [
-        self.packages.${pkgs.stdenv.hostPlatform.system}.fuzzel.drv
+        self.packages.${pkgs.stdenv.hostPlatform.system}.fuzzel.result
         brightnessctl
         wl-clipboard
         xwayland-satellite

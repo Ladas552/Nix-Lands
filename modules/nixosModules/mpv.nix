@@ -8,7 +8,7 @@
     {
       environment.systemPackages = [
         pkgs.ff2mpv
-        self.packages.${pkgs.stdenv.hostPlatform.system}.mpv.drv
+        self.packages.${pkgs.stdenv.hostPlatform.system}.mpv.result
       ];
     };
 }
