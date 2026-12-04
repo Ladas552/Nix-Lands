@@ -13,6 +13,7 @@
       environment.systemPackages = with pkgs; [
         mpc
         self.packages.${pkgs.stdenv.hostPlatform.system}.musnow
+        self.packages.${pkgs.stdenv.hostPlatform.system}.rmpc.result
       ];
 
       hj = {
