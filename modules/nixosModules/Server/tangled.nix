@@ -17,7 +17,7 @@
         # UI
         # inputs.tangled.nixosModules.appview
         # CI
-        inputs.tangled.nixosModules.spindle
+        # inputs.tangled.nixosModules.spindle
       ];
 
       # module
@@ -64,21 +64,21 @@
             };
           };
           # My VPS is too weak for docker containers
-          spindle = {
-            enable = true;
-            server = {
-              listenAddr = "0.0.0.0:6555";
-              hostname = "spindle.ladas552.me";
-              owner = "did:plc:6ikdlkw64mrjygj6cea62kn4";
-              maxJobCount = 1;
-            };
-            keyPath = config.secrets.tangled-spindle-key.path;
-            contact.email = "me@ladas552.me";
-            pipelines = {
-              workflowTimeout = "10m";
-              microvm.defaultImage = "nixos-aarch64";
-            };
-          };
+          # spindle = {
+          #   enable = true;
+          #   server = {
+          #     listenAddr = "0.0.0.0:6555";
+          #     hostname = "spindle.ladas552.me";
+          #     owner = "did:plc:6ikdlkw64mrjygj6cea62kn4";
+          #     maxJobCount = 1;
+          #   };
+          #   keyPath = config.secrets.tangled-spindle-key.path;
+          #   contact.email = "me@ladas552.me";
+          #   pipelines = {
+          #     workflowTimeout = "10m";
+          #     microvm.defaultImage = "nixos-aarch64";
+          #   };
+          # };
         };
       };
 
@@ -89,17 +89,17 @@
             reverse_proxy http://127.0.0.1:3050
           }
         '';
-        "spindle.ladas552.me".extraConfig = ''
-          handle {
-            reverse_proxy http://127.0.0.1:6555
-          }
-        '';
+        # "spindle.ladas552.me".extraConfig = ''
+        #   handle {
+        #     reverse_proxy http://127.0.0.1:6555
+        #   }
+        # '';
       };
 
       # secrets
       secrets."tangled-knot-ssh".owner = "git";
       secrets."tangled-knot-master-key" = { };
-      secrets."tangled-spindle-key".owner = "spindle";
+      # secrets."tangled-spindle-key".owner = "spindle";
 
       # persist for Impermanence
       custom.imp.root = {
@@ -108,8 +108,8 @@
         ];
         cache.directories = [
           # "/var/lib/containers"
-          "/var/log/spindle"
-          "/var/lib/spindle"
+          # "/var/log/spindle"
+          # "/var/lib/spindle"
         ];
       };
     };
