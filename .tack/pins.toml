@@ -33,7 +33,7 @@ adios = "adios"
 
 [inputs]
 # nixpkgs links
-nixpkgs.url = "nixpkgs:nixos-unstable"
+nixpkgs.url = "nixpkgs:nixos-unstable-small"
 # nixpkgs.url = "gh:Nixos/nixpkgs/nixos-unstable"
 
 # Hjem, another home-manager

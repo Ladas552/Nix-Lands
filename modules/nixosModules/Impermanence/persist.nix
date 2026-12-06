@@ -11,6 +11,7 @@
       home = {
         cache = {
           directories = [
+            ".cache/huggingface"
             ".local/share/Trash"
             ".local/share/qalculate"
             ".local/share/TelegramDesktop"

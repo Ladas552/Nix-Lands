@@ -22,7 +22,7 @@
     "nixos-core": "github:manic-systems/nixos-core",
     "nixos-hardware": "github:nixos/nixos-hardware",
     "nixos-wsl": "github:nix-community/NixOS-WSL",
-    "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
+    "nixpkgs": "https://channels.nixos.org/nixos-unstable-small/nixexprs.tar.zst",
     "norg-diagram": "github:DuckTapeMan35/norg-diagram.nvim",
     "nvf": "github:notashelf/nvf",
     "nvim": "github:nix-community/neovim-nightly-overlay",
@@ -259,10 +259,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst?lastModified=1796087880&rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-    "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
-    "lastModified": 1796087880
+    "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1137079.e155c0251757/nixexprs.tar.zst?lastModified=1796525482&rev=e155c0251757310b6e327168e99feb40543989e1",
+    "rev": "e155c0251757310b6e327168e99feb40543989e1",
+    "narHash": "sha256-cu+Ky8KwAKtiVT1b8Va3cP0N+7yVg8PnvbEZEpM7ni8=",
+    "lastModified": 1796525482
   },
   "norg-diagram": {
     "type": "github",
