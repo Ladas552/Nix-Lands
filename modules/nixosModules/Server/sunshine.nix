@@ -1,5 +1,6 @@
 {
   # remote desktop
+  enable = false;
   hosts = [ "pc" ];
   config =
     { meta, ... }:
