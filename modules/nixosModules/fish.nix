@@ -16,8 +16,6 @@
       environment = {
         systemPackages = with pkgs; [
           bat
-          eza
-          zoxide
           fzf
           bat
           btop
@@ -42,7 +40,6 @@
           df = "duf";
           copypaste = "wgetpaste";
           cmatrix = "unimatrix -f -s 95";
-          ls = "eza";
           # fastfetch = "fastfetch | ${lib.getExe pkgs.lolcat}";
           # Nix mantainense
           clean = "nh clean all";
