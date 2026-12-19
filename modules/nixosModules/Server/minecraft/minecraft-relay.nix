@@ -1,4 +1,5 @@
 {
+  enable = false;
   hosts = [ "vps" ];
   config = {
     services.nginx = {

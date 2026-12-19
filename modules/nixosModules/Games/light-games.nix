@@ -39,6 +39,7 @@
         ".config/Antimatter Dimensions"
         ".config/StardewValley"
         ".config/retroarch"
+        ".config/CapoRhythia"
         ".config/arx"
         ".config/openmw"
         ".config/unity3d"

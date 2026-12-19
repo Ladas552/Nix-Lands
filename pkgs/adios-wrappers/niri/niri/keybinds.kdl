@@ -45,6 +45,7 @@ binds {
     Print       { screenshot; }
     Shift+Print { screenshot-screen; }
     Alt+Print   { screenshot-window; }
+    Mod+Print   { spawn-sh "vellum toggle"; }
     // Focus
     Super+Left  { focus-column-left-or-last; }
     Super+Down  { focus-window-down-or-top; }

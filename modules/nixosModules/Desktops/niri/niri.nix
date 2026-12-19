@@ -21,6 +21,7 @@
         brightnessctl
         wl-clipboard
         xwayland-satellite
+        vellum
       ];
       environment.variables = {
         DISPLAY = ":0";

@@ -1,6 +1,7 @@
 {
   # settings and well-known is stolen from @poz https://git.poz.pet/poz/niksos/src/commit/ca0170d49dcf01b9318e0eaaddf0a0e92aab5c74/hosts/szparag/services/conduit.nix
   # and @rysieko at https://tangled.org/did:plc:r6znfbtinv4yhwfpuxdsdvgn
+  enable = false;
   hosts = [ "vps" ];
   config = { config, ... }: {
     services.caddy.virtualHosts = {
