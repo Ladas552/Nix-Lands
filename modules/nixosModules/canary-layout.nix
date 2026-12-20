@@ -28,10 +28,12 @@
       services.keyd = {
         enable = true;
         keyboards.default = {
+          # get these from `sudo keyd -m`
           ids = [
             # Nuphy AirV3
             "19f5:1028:e1045ff3"
             "19f5:1028:bb509bf1"
+            "07d7:0000:289c6699"
             # Laptop keyboard
             "0001:0001:093d12dc"
           ];

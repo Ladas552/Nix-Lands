@@ -1,7 +1,1 @@
-_: {
-  options = {
-    keybinds.default = {
-      i = "recolor";
-    };
-  };
-}
+_: { options.keybinds.default.i = "recolor"; }
