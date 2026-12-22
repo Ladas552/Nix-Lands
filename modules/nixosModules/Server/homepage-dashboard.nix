@@ -60,10 +60,16 @@
                   href = "https://jellyfin.ladas552.me";
                 };
               }
+              # {
+              #   "Navidrome" = {
+              #     description = "Music via Sonic boom serivce";
+              #     href = "https://navidrome.ladas552.me";
+              #   };
+              # }
               {
-                "Navidrome" = {
+                "Gonic" = {
                   description = "Music via Sonic boom serivce";
-                  href = "https://navidrome.ladas552.me";
+                  href = "https://gonic.ladas552.me";
                 };
               }
               # {
