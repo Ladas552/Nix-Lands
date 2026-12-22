@@ -98,6 +98,7 @@
 
       # secrets
       secrets."tangled-knot-ssh".owner = "git";
+      secrets."tangled-knot-ssh.ssh-mldsa44-ed25519".owner = "git";
       secrets."tangled-knot-master-key" = { };
       # secrets."tangled-spindle-key".owner = "spindle";
 
