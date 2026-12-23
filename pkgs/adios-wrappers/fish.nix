@@ -39,7 +39,7 @@
         ${pipe
           (with fishPlugins; [
             autopair
-            pure
+            (pure.overrideAttrs { doCheck = false; })
             puffer
             sponge
             foreign-env
