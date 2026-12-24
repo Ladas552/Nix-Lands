@@ -18,8 +18,10 @@
         user = "copyparty";
         group = "media";
         settings = {
-          i = "0.0.0.0";
+          i = "127.0.0.1";
           p = 3210;
+          ipr = [ "100.64.0.0/10=admin" ]; # only allow my ip to login
+          no-robots = true;
         };
         accounts.admin.passwordFile = config.secrets."copypartyl".path;
         volumes = {

@@ -1,7 +1,11 @@
 { promise, ... }: {
   options = {
     package.default = promise (
-      { inputs }: (inputs.nixpkgs.pkgs.kitty.overrideAttrs { doCheck = false; doInstallCheck = false; })
+      { inputs }:
+      (inputs.nixpkgs.pkgs.kitty.overrideAttrs {
+        doCheck = false;
+        doInstallCheck = false;
+      })
     );
     settings.default = {
       #kitty.conf
