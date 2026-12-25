@@ -49,7 +49,7 @@
           eh = "cd ${meta.configPath} && nvim ./";
           # eh = "hx ${meta.configPath}";
           # en = "hx ${meta.configPath}";
-          n = "ssh-add ~/.ssh/NixToks";
+          n = "ssh-add ~/.ssh/${meta.hostname}";
           # Git
           g = "git";
           gal = "git add ./*";
